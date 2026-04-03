@@ -12,7 +12,7 @@ ___
 ![Temperature Readings](https://github.com/rodtezla/Temperature-Fan-Controlled-Project/blob/masterBranch/TempReadingsScreen.jpg)
 ___
 ## Arduino IDE
-![arduino IDE Image](https://docs.arduino.cc/static/4106ba9a36bb5b73bc95520a96f785ea/29114/AEK-CH2-SC2.1-ARDUINO-IDE.png)
+![arduino IDE Image](https://www.circuitbasics.com/wp-content/uploads/2020/05/Arduino-IDE-1-1024x878.png)
 
 To run the source code file, ensure the arduino IDE is installed on your computer
 
